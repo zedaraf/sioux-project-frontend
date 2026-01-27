@@ -1,0 +1,179 @@
+nav {
+  padding: 15px;
+  background-color: #F15D04;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav img {
+  height: 40px;
+}
+
+.btn {
+  padding: 10px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-gray {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.btn-blue {
+  background: #4285f4;
+  color: white;
+}
+
+.btn-user {
+  border-radius: 50px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center
+}
+
+.role-pill {
+  margin-left: 12px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid #dedede;
+  background: #fff;
+  color: #333;
+}
+
+.role-pill.admin {
+  background: #fff3e0;
+  border-color: #f5b249;
+  color: #b35500;
+}
+
+.role-pill.reception {
+  background: #eaf4ff;
+  border-color: #bcd6f5;
+  color: #265a90;
+}
+
+svg {
+  vertical-align: -2px;
+}
+
+.profile-wrap {
+  position: relative;
+  margin-left: 12px
+}
+
+.profile-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform .12s ease
+}
+
+.profile-circle:hover {
+  transform: scale(1.03)
+}
+
+.profile-menu {
+  position: absolute;
+  right: 0;
+  top: 56px;
+  min-width: 180px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-6px);
+  transition: opacity .18s ease, transform .18s ease
+}
+
+.profile-menu.open {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0)
+}
+
+.profile-item {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f0f0f0
+}
+
+.profile-item:last-child {
+  border-bottom: none
+}
+
+
+.profile-action-btn {
+  width: 100%;
+  background: transparent;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.profile-action-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.profile-menu .profile-item {
+  transform: translateY(-4px);
+  transition: transform .2s ease
+}
+
+.profile-menu.open .profile-item {
+  transform: translateY(0)
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+  }
+
+  nav h1 {
+    margin: auto;
+  }
+
+  .btn {
+    width: 100%;
+    margin: 5px auto;
+  }
+
+  .header-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .header-actions .btn {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  nav img {
+    margin: auto;
+  }
+
+  .profile-circle {
+    border-radius: 10px;
+  }
+}
+
+.logout-btn {
+  border-radius: 0 0 10px 10px;
+}
+
+.logout-btn:hover {
+  background-color: #aaa;
+}

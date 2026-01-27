@@ -1,0 +1,252 @@
+.admin-page {
+    min-height: calc(100vh - 80px);
+    padding: 48px clamp(20px, 5vw, 80px);
+    background: radial-gradient(circle at top left, #eef3ff 0%, #f4f7fb 45%, #ffffff 100%);
+}
+
+.admin-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    max-width: 1200px;
+    margin: 0 auto 28px;
+}
+
+.admin-toolbar h2 {
+    margin: 0;
+    font-size: 28px;
+    color: #0c1c3d;
+}
+
+.admin-toolbar p {
+    margin: 8px 0 0;
+    color: #4d5c76;
+    font-size: 15px;
+}
+
+.admin-card {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(15, 24, 49, 0.08);
+    padding: 0;
+    overflow: hidden;
+}
+
+.admin-table-wrap {
+    overflow-x: auto;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 720px;
+}
+
+.admin-table thead {
+    background: #f9fbff;
+}
+
+.admin-table th {
+    text-align: left;
+    padding: 20px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #6e7ca0;
+    border-bottom: 1px solid #ecf0f5;
+}
+
+.admin-table td {
+    padding: 22px 20px;
+    border-bottom: 1px solid #f1f3f8;
+    vertical-align: middle;
+}
+
+.admin-table tbody tr:hover {
+    background: #fdfdfd;
+}
+
+.admin-loader,
+.admin-empty {
+    padding: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6e7ca0;
+    font-size: 16px;
+}
+
+.admin-alert {
+    max-width: 1200px;
+    margin: 0 auto 16px;
+    padding: 14px 18px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.admin-alert--error {
+    background: #ffe8e8;
+    color: #a81717;
+    border: 1px solid #f8b2b2;
+}
+
+.admin-alert--warn {
+    background: #fff8e0;
+    color: #9a6300;
+    border: 1px solid #f7da96;
+}
+
+.admin-user {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-user__email {
+    font-weight: 600;
+    color: #111b34;
+}
+
+.admin-meta {
+    font-size: 12px;
+    color: #6e7ca0;
+    margin-top: 4px;
+}
+
+.role-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 13px;
+    border: 1px solid transparent;
+}
+
+.role-chip--admin {
+    background: #fff1e5;
+    color: #b04700;
+    border-color: #ffc79f;
+}
+
+.role-chip--reception {
+    background: #e7f1ff;
+    color: #114c99;
+    border-color: #b9d5ff;
+}
+
+.admin-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.admin-actions .btn {
+    margin-left: 0;
+    min-width: 180px;
+}
+
+.btn-red {
+    background: #ff5b5b;
+    color: #fff;
+}
+
+.btn[disabled] {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.admin-actions__self {
+    color: #6e7ca0;
+    font-style: italic;
+}
+
+.admin-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 10, 30, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.admin-modal__card {
+    background: #fff;
+    border-radius: 16px;
+    width: min(420px, 100%);
+    padding: 32px;
+    box-shadow: 0 25px 70px rgba(10, 20, 40, 0.15);
+}
+
+.admin-modal__card h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+
+.admin-modal__card p {
+    margin-top: 0;
+    margin-bottom: 24px;
+    color: #4d5c76;
+}
+
+.admin-modal__card label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #26324c;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.admin-modal__card input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #d7deef;
+    font-size: 15px;
+    transition: border-color 0.2s ease;
+}
+
+.admin-modal__card input:focus {
+    outline: none;
+    border-color: #4d7cff;
+    box-shadow: 0 0 0 3px rgba(77, 124, 255, 0.15);
+}
+
+.admin-modal__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.admin-error {
+    color: #c12f2f;
+    font-size: 13px;
+    margin-top: 8px;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .admin-toolbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .admin-actions {
+        flex-direction: column;
+    }
+
+    .admin-actions .btn {
+        width: 100%;
+    }
+
+    .admin-card {
+        border-radius: 16px;
+    }
+}

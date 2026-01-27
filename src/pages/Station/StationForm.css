@@ -1,0 +1,34 @@
+.station-form-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.station-form-element {
+  width: 100%;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  background-color: white;
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.station-form-input {
+  height: 48px;
+  padding: 0 16px;
+}
+
+.station-form-textarea {
+  padding: 16px 16px;
+  resize: none;
+}
+
+.station-form-button {
+  height: 50px;
+  background-color: #f56a00;
+  color: white;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 16px;
+}

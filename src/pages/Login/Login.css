@@ -1,0 +1,215 @@
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    padding: 2rem;
+}
+
+.login-card {
+    width: min(520px, 92%);
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    align-items: stretch;
+}
+
+.login-intro {
+    padding-left: 0.25rem;
+    margin-bottom: 4px;
+}
+
+.login-greeting {
+    font-size: 28px;
+    line-height: 1.05;
+    margin: 0;
+    font-weight: 700;
+    color: #0b0b0b;
+    text-transform: none;
+}
+
+.login-sub {
+    margin: 8px 0 0 0;
+    color: #444;
+    font-size: 14px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.input-label {
+    position: relative;
+}
+
+.pill-input {
+    width: 100%;
+    height: 48px;
+    background: #ececec;
+    border: none;
+    border-radius: 12px;
+    padding: 0 52px 0 18px;
+    font-size: 15px;
+    color: #111;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.pill-input::placeholder {
+    color: #8a8a8a;
+}
+
+.password-label .pill-input {
+    padding-right: 52px;
+}
+
+.eye-btn {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 32px;
+    width: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+}
+
+.eye-btn svg {
+    display: block;
+}
+
+.submit-btn {
+    width: 100%;
+    height: 48px;
+    background: #eb6100;
+    /* orange */
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.submit-btn:disabled {
+    opacity: 0.7;
+    cursor: default;
+}
+
+.text-btn {
+    background: none;
+    border: none;
+    color: #444;
+    font-size: 14px;
+    text-decoration: underline;
+    cursor: pointer;
+    padding: 6px 0;
+    align-self: flex-start;
+}
+
+.text-btn.muted {
+    color: #666;
+}
+
+.text-btn:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.login-error {
+    color: #b00020;
+    background: #fdecea;
+    padding: 0.6rem 0.75rem;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.reset-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    z-index: 1000;
+}
+
+.reset-dialog {
+    background: #fff;
+    border-radius: 20px;
+    width: min(420px, 100%);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.2);
+    padding: 1.5rem;
+}
+
+.reset-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.reset-header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.reset-close {
+    border: none;
+    background: transparent;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.reset-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.reset-error {
+    color: #b00020;
+    font-size: 14px;
+}
+
+.reset-success {
+    color: #1b8a2f;
+    font-size: 14px;
+}
+
+.reset-hint {
+    font-size: 13px;
+    color: #666;
+    margin: 0;
+}
+
+.reset-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    align-items: center;
+}
+
+.visually-hidden {
+    position: absolute !important;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+    white-space: nowrap;
+}
+
+@media (min-width: 900px) {
+    .login-card {
+        width: 520px;
+    }
+}

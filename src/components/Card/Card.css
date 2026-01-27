@@ -1,0 +1,66 @@
+.card-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background-color: #dfdfdf;
+  width: 210px;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+.card .flex-btw {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card .top {
+  padding: 10px 5px 10px 10px;
+}
+
+.top .dot {
+  height: 20px;
+  width: 20px;
+  background-color: #ff0000;
+  border-radius: 50%;
+}
+
+.top .square {
+  height: 20px;
+  width: 20px;
+  background-color: #ff0000;
+}
+
+.card .middle {
+  width: 90%;
+  height: 100px;
+  margin: 10px auto;
+  background-color: #ecebeb;
+  border-radius: 8px;
+}
+
+.card .middle span {
+  font-size: 12px;
+  padding: 5px;
+}
+
+.card .bottom {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.bottom button {
+  background-color: #ecebeb;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  width: 48%;
+}
+
+.icon {
+  vertical-align: -1px;
+}

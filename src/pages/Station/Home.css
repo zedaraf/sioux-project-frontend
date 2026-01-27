@@ -1,0 +1,85 @@
+.station-container {
+  margin: 20px;
+}
+
+.station-table-container {
+  overflow-x: auto;
+}
+
+.station-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  border-radius: 20px;
+}
+
+.station-table th,
+.station-table td {
+  padding: 12px;
+  text-align: left;
+}
+
+.station-table th {
+  background-color: #b0abab;
+  color: #000000;
+}
+
+.station-table thead tr:first-child th:first-child {
+  border-top-left-radius: 10px;
+}
+
+.station-table thead tr:first-child th:last-child {
+  border-top-right-radius: 10px;
+}
+
+.station-table th {
+  background-color: #b0abab;
+  color: #000000;
+  border-bottom: 2px solid #999;
+}
+
+.station-button {
+  background-color: #f56a00;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  /* padding and margin handled by utility classes */
+}
+
+.station-button:hover {
+  color: white;
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.station-mode-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.station-mode-btn {
+  padding: 12px 24px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  background-color: #f0f0f0;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.station-mode-btn.active {
+  background-color: #f56a00;
+  color: white;
+  border-color: #f56a00;
+}
